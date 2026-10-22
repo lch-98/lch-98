@@ -34,9 +34,9 @@ This repository contains various projects that showcase my skills and experiment
 ## 📁 What's Inside
 | Project | Description | Tech Stack |
 |---------|------------|------------|
-| 🛰️ **Weather Information System** | A real-time weather system using FreeRTOS. | FreeRTOS, UART, C |
-| 🚗 **Vehicle Control Module** | Intelligent module for vehicle control using AI and CAN communication. | C++, CAN, Deep Learning |
-| 🤖 **Autonomous RC Car** | A small-scale autonomous vehicle using Python and embedded protocols. | Python, UART, I2C, OpenCV, ROS2 |
+| 🔍 **CANopen Lens** | A CANopen log analyzer that identifies communication issues, explains node state transitions, and helps diagnose faults from candump logs. Available as a desktop app and Python library. | Python, CANopen, PySide6, pytest |
+| 🗺️ **MAPF Selective Replan** | A multi-agent pathfinding project that uses selective replanning and tiered escalation to handle unexpected obstacles without replanning every agent. Includes a C++ planning core and a Python GUI demo. | C++, Python, pybind11, Pygame, CMake |
+| 🤖 **2-Wheel AMR (ROS 2)** | A self-built differential-drive AMR featuring simulation, SLAM, autonomous navigation, IMU-based EKF odometry fusion, and STM32-based CANopen motor control. | ROS 2 Humble, Python, STM32, CANopen, Nav2, SLAM Toolbox |
 
 ---
 
@@ -45,13 +45,9 @@ This repository contains various projects that showcase my skills and experiment
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=Mathworks&logoColor=white)
 
 **Frameworks & Libraries**  
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=flat&logo=ros&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat&logo=qt&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white)
 
 **Operating Systems & Tools**  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
